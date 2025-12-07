@@ -1,0 +1,13 @@
+{
+  "folders": [
+	{
+		"path": "../../../Icantech_Web2"
+	},
+	{
+		"path": ".."
+	}
+],
+  "settings": {
+    "liveServer.settings.multiRootWorkspaceName": "LTW2_Lesson_2_chinh"
+  }
+}
